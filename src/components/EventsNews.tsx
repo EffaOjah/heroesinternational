@@ -6,7 +6,7 @@ export default function EventsNews() {
           {/* Events Calendar */}
           <div className="lg:col-span-1">
             <div className="flex items-center justify-between mb-6 md:mb-8">
-              <h3 className="text-xl md:text-2xl font-extrabold uppercase tracking-tight">Upcoming Events</h3>
+              <h3 className="text-xl md:text-2xl font-serif font-bold uppercase tracking-tight">Upcoming Events</h3>
               <a className="text-primary font-bold text-sm hover:underline" href="#">View All</a>
             </div>
             <div className="space-y-6">
@@ -56,7 +56,7 @@ export default function EventsNews() {
           {/* News & Announcements */}
           <div className="lg:col-span-2">
             <div className="flex items-center justify-between mb-6 md:mb-8">
-              <h3 className="text-xl md:text-2xl font-extrabold uppercase tracking-tight">Latest News</h3>
+              <h3 className="text-xl md:text-2xl font-serif font-bold uppercase tracking-tight">Latest News</h3>
               <a className="text-primary font-bold text-sm hover:underline" href="#">News Archive</a>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">

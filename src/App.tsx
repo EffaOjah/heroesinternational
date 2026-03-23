@@ -1,31 +1,26 @@
-import TopNav from './components/TopNav'
-import Hero from './components/Hero'
-import Mission from './components/Mission'
-import Differentiators from './components/Differentiators'
-import EventsNews from './components/EventsNews'
-import SocialFeed from './components/SocialFeed'
-import Programs from './components/Programs'
-import WhyChooseUs from './components/WhyChooseUs'
-import Location from './components/Location'
-import Footer from './components/Footer'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import ScrollToTop from './components/ScrollToTop';
+import BackToTopButton from './components/BackToTopButton';
+import Home from './pages/Home';
+import Academics from './components/Academics';
+import Contact from './pages/Contact';
+import Information from './pages/Information';
+import Apply from './pages/Apply';
 
 function App() {
   return (
-    <div className="bg-white text-on-surface font-body min-h-screen">
-      <TopNav />
-      <main>
-        <Hero />
-        <Mission />
-        <Differentiators />
-        <EventsNews />
-        <SocialFeed />
-        <Programs />
-        <WhyChooseUs />
-        <Location />
-      </main>
-      <Footer />
-    </div>
+    <Router>
+      <ScrollToTop />
+      <BackToTopButton />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/academics" element={<Academics />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/information" element={<Information />} />
+        <Route path="/apply" element={<Apply />} />
+      </Routes>
+    </Router>
   )
 }
 
-export default App
+export default App;

@@ -4,7 +4,7 @@ export default function SocialFeed() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12 md:mb-16">
           <span className="text-primary font-extrabold tracking-widest text-xs md:text-sm uppercase mb-2 block">@HEROESINTL</span>
-          <h2 className="text-3xl md:text-4xl font-extrabold mb-4">Life at Heroes</h2>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">Life at Heroes</h2>
           <p className="text-on-surface-variant text-sm md:text-base">Follow our journey on social media</p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 instagram-grid">

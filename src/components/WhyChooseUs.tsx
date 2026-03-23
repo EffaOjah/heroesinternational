@@ -13,7 +13,7 @@ export default function WhyChooseUs() {
           </div>
           <div className="order-1 lg:order-2">
             <span className="text-primary font-extrabold tracking-widest text-xs md:text-sm uppercase mb-4 block">ADMISSIONS OPEN</span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-on-surface mb-8">Why Choose Heroes International Schools?</h2>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-on-surface mb-8">Why Choose Heroes International Schools?</h2>
             <div className="space-y-6 md:space-y-8">
               <div className="flex gap-4 md:gap-6">
                 <div className="shrink-0 w-10 h-10 md:w-12 md:h-12 bg-primary rounded-lg flex items-center justify-center text-white">
